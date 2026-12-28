@@ -4,7 +4,7 @@ class MangaDot extends ComicSource {
   version = "1.0.0";
   minAppVersion = "1.16.0";
   // 把下面这一行改成这个 .js 文件实际部署后的 HTTPS 地址
-  url = "https://github.com/shiluo15025/dongman/blob/main/mangadot.js";
+  url = "https://cdn.jsdelivr.net/gh/shiluo15025/dongman@main/mangadot.js";
 
   // 探索页占位：mangadot 无公开的最新/热门列表 API
   explore = [
