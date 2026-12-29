@@ -19,5 +19,12 @@
     "key": "comick_art",
     "version": "1.0.0",
     "description": "ComicK：搜索、探索、详情与在线看图（目录只取第一页）"
+  },
+  {
+    "name": "Naisho（naisho.moe）",
+    "fileName": "naisho.js",
+    "key": "naisho_moe",
+    "version": "1.0.0",
+    "description": "Naisho：搜索、最新画廊、详情与在线看图（只取第一页）"
   }
 ]
