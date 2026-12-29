@@ -64,22 +64,41 @@ function themangaComic(item) {
   });
 }
 
-async function themangaList(params, label) {
+async function themangaBrowse(extra, page) {
+  const current = Math.max(1, parseInt(page, 10) || 1);
   const payload = await themangaJson(
     "/api/titles/browse",
-    Object.assign({ page: 1, limit: 24 }, params),
-    label
+    Object.assign({ page: current, limit: 24 }, extra),
+    "列表"
   );
+  const pagination = (payload && payload.pagination) || {};
+  const totalPages = parseInt(pagination.totalPages, 10);
   return {
     comics: (Array.isArray(payload.data) ? payload.data : []).map(themangaComic),
-    maxPage: 1,
+    maxPage: Number.isFinite(totalPages) && totalPages > 0 ? totalPages : current,
+  };
+}
+
+async function themangaSearch(keyword, page) {
+  const current = Math.max(1, parseInt(page, 10) || 1);
+  // 关键字搜索时站点的 total/totalPages 返回的是全站总数，不能拿来当搜索页数。
+  // 每页最多 60 条，取满则允许下一页，不满则说明是最后一页。
+  const payload = await themangaJson(
+    "/api/titles/browse",
+    { q: keyword, page: current, limit: 60 },
+    "搜索"
+  );
+  const list = Array.isArray(payload.data) ? payload.data : [];
+  return {
+    comics: list.map(themangaComic),
+    maxPage: list.length >= 60 ? current + 1 : current,
   };
 }
 
 class TheMangaSource extends ComicSource {
   name = "TheManga（themanga.net）";
   key = "themanga_net";
-  version = "1.0.0";
+  version = "1.1.0";
   minAppVersion = "1.16.0";
   url = "https://cdn.jsdelivr.net/gh/shiluo15025/dongman@main/themanga.js";
 
@@ -87,21 +106,26 @@ class TheMangaSource extends ComicSource {
     {
       title: "最新更新",
       type: "multiPageComicList",
-      load: async () => await themangaList({ sort: "latest" }, "最新列表"),
+      load: async (page) => await themangaBrowse({ sort: "latest" }, page),
     },
     {
       title: "最高评分",
       type: "multiPageComicList",
-      load: async () => await themangaList({ sort: "rating" }, "评分列表"),
+      load: async (page) => await themangaBrowse({ sort: "rating" }, page),
+    },
+    {
+      title: "标题 A–Z",
+      type: "multiPageComicList",
+      load: async (page) => await themangaBrowse({ sort: "alpha" }, page),
     },
   ];
 
   search = {
     optionList: [],
-    load: async (keyword) => {
+    load: async (keyword, options, page) => {
       const query = String(keyword || "").trim();
       if (!query) return { comics: [], maxPage: 1 };
-      return await themangaList({ q: query }, "搜索");
+      return await themangaSearch(query, page);
     },
   };
 

@@ -10,21 +10,21 @@
     "name": "TheManga（themanga.net）",
     "fileName": "themanga.js",
     "key": "themanga_net",
-    "version": "1.0.0",
-    "description": "TheManga：搜索、探索、详情与在线看图（图片 CDN 可能触发 Cloudflare 验证）"
+    "version": "1.1.0",
+    "description": "TheManga：搜索、探索、详情与在线看图（支持分页）"
   },
   {
     "name": "ComicK（comick.art）",
     "fileName": "comick.js",
     "key": "comick_art",
-    "version": "1.0.0",
-    "description": "ComicK：搜索、探索、详情与在线看图（目录只取第一页）"
+    "version": "1.1.0",
+    "description": "ComicK：搜索、探索、完整目录与在线看图（目录语言可在设置里选择）"
   },
   {
     "name": "Naisho（naisho.moe）",
     "fileName": "naisho.js",
     "key": "naisho_moe",
-    "version": "1.0.0",
-    "description": "Naisho：搜索、最新画廊、详情与在线看图（只取第一页）"
+    "version": "1.1.0",
+    "description": "Naisho：搜索、最新画廊、详情与在线看图（支持分页）"
   }
 ]

@@ -78,11 +78,9 @@ function naishoState(html) {
   };
 }
 
-async function naishoGrid(url, keyword) {
-  const html = await naishoText(url);
-  const state = naishoState(html);
-  const lazy = state.xinit.match(/__lazyLoad\('([^']+)'\)/);
-  if (!lazy) throw new Error("Naisho 列表初始化参数缺失");
+const NAISHO_GRID_CACHE = new Map();
+
+async function naishoLivewire(state, url, method, params) {
   const response = await fetch(state.update, {
     method: "POST",
     headers: {
@@ -101,8 +99,8 @@ async function naishoGrid(url, keyword) {
           updates: {},
           calls: [
             {
-              method: "__lazyLoad",
-              params: [lazy[1]],
+              method: method,
+              params: params,
               metadata: { island: null },
             },
           ],
@@ -123,32 +121,91 @@ async function naishoGrid(url, keyword) {
       "Naisho 列表加载失败" + (toast && toast.params && toast.params.message ? "：" + toast.params.message : "")
     );
   }
-  const params = typeof loaded.params === "string" ? JSON.parse(loaded.params) : loaded.params;
-  const items = params && Array.isArray(params.items) ? params.items : [];
+  const detail = typeof loaded.params === "string" ? JSON.parse(loaded.params) : loaded.params;
+  const items = detail && Array.isArray(detail.items) ? detail.items : [];
+  let hasMore = false;
+  try {
+    const snapshot = JSON.parse(result.components[0].snapshot);
+    hasMore = !!(snapshot.data && snapshot.data.hasMore);
+  } catch (error) {
+    hasMore = false;
+  }
   return {
-    comics: items
-      .filter((item) => item && item.slug)
-      .map((item) => {
-        const tags = [];
-        if (item.category && item.category.name) tags.push("分类：" + item.category.name);
-        if (item.language && item.language.code) tags.push("语言：" + item.language.code);
-        if (item.page_count) tags.push("页数：" + item.page_count);
-        return new Comic({
-          id: String(item.slug),
-          title: item.name || "未命名画廊",
-          cover: item.cover || "",
-          tags: tags,
-          description: keyword ? "搜索：" + keyword : "",
-        });
-      }),
-    maxPage: 1,
+    snapshot: result.components[0].snapshot,
+    items: items,
+    hasMore: hasMore,
+  };
+}
+
+function naishoComics(items, keyword) {
+  return items
+    .filter((item) => item && item.slug)
+    .map((item) => {
+      const tags = [];
+      if (item.category && item.category.name) tags.push("分类：" + item.category.name);
+      if (item.language && item.language.code) tags.push("语言：" + item.language.code);
+      if (item.page_count) tags.push("页数：" + item.page_count);
+      return new Comic({
+        id: String(item.slug),
+        title: item.name || "未命名画廊",
+        cover: item.cover || "",
+        tags: tags,
+        description: keyword ? "搜索：" + keyword : "",
+      });
+    });
+}
+
+async function naishoOpenGrid(url, keyword) {
+  const html = await naishoText(url);
+  const pageState = naishoState(html);
+  const lazy = pageState.xinit.match(/__lazyLoad\('([^']+)'\)/);
+  if (!lazy) throw new Error("Naisho 列表初始化参数缺失");
+  const result = await naishoLivewire(pageState, url, "__lazyLoad", [lazy[1]]);
+  const state = {
+    url: url,
+    keyword: keyword,
+    update: pageState.update,
+    token: pageState.token,
+    snapshot: result.snapshot,
+    page: 1,
+    hasMore: result.hasMore,
+    pages: new Map([[1, naishoComics(result.items, keyword)]]),
+  };
+  NAISHO_GRID_CACHE.set(url, state);
+  if (NAISHO_GRID_CACHE.size > 20) {
+    const oldest = NAISHO_GRID_CACHE.keys().next().value;
+    if (oldest !== undefined && oldest !== url) NAISHO_GRID_CACHE.delete(oldest);
+  }
+  return state;
+}
+
+async function naishoLoadMore(state) {
+  const result = await naishoLivewire(state, state.url, "loadMore", []);
+  state.snapshot = result.snapshot;
+  state.hasMore = result.hasMore;
+  state.page += 1;
+  state.pages.set(state.page, naishoComics(result.items, state.keyword));
+}
+
+async function naishoGrid(url, keyword, page) {
+  const wanted = Math.max(1, parseInt(page, 10) || 1);
+  if (wanted > 100) throw new Error("Naisho 最多翻到第 100 页");
+  let state = NAISHO_GRID_CACHE.get(url);
+  if (!state) state = await naishoOpenGrid(url, keyword);
+  while (state.page < wanted && state.hasMore) await naishoLoadMore(state);
+  if (!state.pages.has(wanted)) {
+    return { comics: [], maxPage: Math.max(1, state.page) };
+  }
+  return {
+    comics: state.pages.get(wanted),
+    maxPage: state.hasMore || state.page > wanted ? wanted + 1 : wanted,
   };
 }
 
 class NaishoSource extends ComicSource {
   name = "Naisho（naisho.moe）";
   key = "naisho_moe";
-  version = "1.0.0";
+  version = "1.1.0";
   minAppVersion = "1.16.0";
   url = "https://cdn.jsdelivr.net/gh/shiluo15025/dongman@main/naisho.js";
 
@@ -156,16 +213,20 @@ class NaishoSource extends ComicSource {
     {
       title: "最新画廊",
       type: "multiPageComicList",
-      load: async () => await naishoGrid(NAISHO_BASE + "/g", ""),
+      load: async (page) => await naishoGrid(NAISHO_BASE + "/g", "", page),
     },
   ];
 
   search = {
     optionList: [],
-    load: async (keyword) => {
+    load: async (keyword, options, page) => {
       const query = String(keyword || "").trim();
       if (!query) return { comics: [], maxPage: 1 };
-      return await naishoGrid(NAISHO_BASE + "/g?search=" + encodeURIComponent(query), query);
+      return await naishoGrid(
+        NAISHO_BASE + "/g?search=" + encodeURIComponent(query),
+        query,
+        page
+      );
     },
   };
 
