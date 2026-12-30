@@ -1,0 +1,11 @@
+[
+  {
+    "name": "Toomics 玩漫（繁中） · Vensrc MOD",
+    "key": "toomics",
+    "version": "1.0.2",
+    "fileName": "toomics.js",
+    "url": "https://raw.githubusercontent.com/laincat/vensrc/ac3d60d6e02970cc40c644012d66ac42b3270c8e/sources/toomics.js",
+    "minAppVersion": "1.6.3",
+    "description": "laincat/vensrc MOD 维护版（VeneraX 巡检通过，2026-12-09）"
+  }
+]
