@@ -1,0 +1,371 @@
+[
+  {
+    "name": "A漫",
+    "key": "aman8",
+    "version": "1.0.0",
+    "fileName": "aman.js",
+    "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/aman.js",
+    "minAppVersion": "1.6.0",
+    "description": "laincat/vensrc 扩展订阅（VeneraX 巡检通过，2026-12-09）；国内直连可能需代理"
+  },
+  {
+    "name": "ehentai",
+    "key": "ehentai",
+    "version": "1.2.0",
+    "fileName": "ehentai.js",
+    "url": "https://raw.githubusercontent.com/venera-app/venera-configs/a04e05591f7832f7166d6660546613c114d6738a/ehentai.js",
+    "minAppVersion": "1.5.3",
+    "description": "laincat/vensrc 主订阅（VeneraX 巡检通过，2026-12-09）；国内直连可能需代理"
+  },
+  {
+    "name": "H-Comic",
+    "key": "hcomic",
+    "version": "1.0.1",
+    "fileName": "hcomic.js",
+    "url": "https://raw.githubusercontent.com/Magentadots/venera-configs/a45ef9b84eea4054a1c7cfdfad40ffb3879e9556/sources/hcomic.js",
+    "minAppVersion": "1.6.0",
+    "description": "laincat/vensrc 扩展订阅（VeneraX 巡检通过，2026-12-09）；国内直连可能需代理"
+  },
+  {
+    "name": "HentaiFox 系列 · Vensrc MOD",
+    "key": "hentaifox",
+    "version": "1.0.1",
+    "fileName": "hentaifox.js",
+    "url": "https://raw.githubusercontent.com/laincat/vensrc/ac3d60d6e02970cc40c644012d66ac42b3270c8e/sources/hentaifox.js",
+    "minAppVersion": "1.4.0",
+    "description": "laincat/vensrc MOD 维护版（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "hitomi",
+    "key": "hitomi",
+    "version": "1.0.1",
+    "fileName": "hitomi.js",
+    "url": "https://raw.githubusercontent.com/Olivia-183/comic-sources/2a024e4e9e495130bbc4bc974cff0741210c0a69/hitomi.js",
+    "minAppVersion": "1.6.0",
+    "description": "Olivia-183 实测：浏览/详情/读图/搜索均通过（2026-12-26）；国内直连可能需代理"
+  },
+  {
+    "name": "Komiic",
+    "key": "Komiic",
+    "version": "1.0.3",
+    "fileName": "komiic.js",
+    "url": "https://raw.githubusercontent.com/venera-app/venera-configs/a04e05591f7832f7166d6660546613c114d6738a/komiic.js",
+    "minAppVersion": "1.0.0",
+    "description": "laincat/vensrc 扩展订阅（VeneraX 巡检通过，2026-12-09）；国内直连可能需代理"
+  },
+  {
+    "name": "Manga18FX",
+    "key": "manga18fx",
+    "version": "1.0.2",
+    "fileName": "manga18fx.js",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/raw_comic/manga18fx.js",
+    "minAppVersion": "1.6.0",
+    "description": "laincat/vensrc 主订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "nhentai",
+    "key": "nhentai",
+    "version": "1.1.2",
+    "fileName": "nhentai.js",
+    "url": "https://raw.githubusercontent.com/maplessovo/venera-configs/e5fdb81f64e05beb5d25e98a43a05e2011d81569/nhentai.js",
+    "minAppVersion": "1.0.0",
+    "description": "laincat/vensrc 主订阅（VeneraX 巡检通过，2026-12-09）；国内直连可能需代理"
+  },
+  {
+    "name": "大人漫画（私人）",
+    "key": "private_drmh3",
+    "version": "1.0.0",
+    "fileName": "drmh3.js",
+    "url": "https://raw.githubusercontent.com/Taototo/venera-comic-sources/3de9a7fa1b71f4a4bf25c8bfcd65c485920e2435/sources/private/drmh3.js",
+    "minAppVersion": "1.0.0",
+    "description": "laincat/vensrc 扩展订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "漫小肆",
+    "key": "mxs",
+    "version": "1.0.0",
+    "fileName": "mxs.js",
+    "url": "https://raw.githubusercontent.com/venera-app/venera-configs/a04e05591f7832f7166d6660546613c114d6738a/mxs.js",
+    "minAppVersion": "1.5.0",
+    "description": "laincat/vensrc 扩展订阅（VeneraX 巡检通过，2026-12-09）；国内直连可能需代理"
+  },
+  {
+    "name": "热辣漫画 · Vensrc MOD",
+    "key": "hot_manga",
+    "version": "1.0.3",
+    "fileName": "sources/hot_manga.js",
+    "url": "https://raw.githubusercontent.com/laincat/vensrc/e3c3bff000f73bc2c9a02ed926b80c14ac2eb61a/sources/hot_manga.js",
+    "minAppVersion": "1.6.0",
+    "description": "laincat/vensrc MOD 维护版（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "熱辣漫畫",
+    "key": "relamanhua",
+    "version": "1.0.0",
+    "fileName": "relamanhua.js",
+    "url": "https://cdn.jsdelivr.net/gh/handahao666-boop/venera_comic_source@a59bdea5b75b00f3770c2b831ef830aac05cc67e/relamanhua.js",
+    "minAppVersion": "1.6.3",
+    "description": "Aezir 实测（VeneraX 3.0.1，2026-11-22）：列表、详情通过"
+  },
+  {
+    "name": "禁漫天堂",
+    "key": "jm",
+    "version": "1.9.4",
+    "fileName": "recode-jm.js",
+    "url": "https://raw.githubusercontent.com/BB-CHICKEN/venera-jm/5996229a5b7387c66082b19ba5dc5d4e0f3e1aef/recode-jm.js",
+    "minAppVersion": "1.16.0",
+    "description": "laincat/vensrc 主订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "禁漫天堂X",
+    "key": "jmx",
+    "version": "2.1.0",
+    "fileName": "jmcomic.js",
+    "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/jmcomic.js",
+    "minAppVersion": "1.6.0",
+    "description": "laincat/vensrc 主订阅（VeneraX 巡检通过，2026-12-09）；国内直连可能需代理"
+  },
+  {
+    "name": "紳士漫畫 · Vensrc MOD",
+    "key": "wnacg",
+    "version": "1.4.3",
+    "fileName": "wnacg.js",
+    "url": "https://raw.githubusercontent.com/laincat/vensrc/896f1ec3cf292c81aea6b99c330fdd93fe60a675/sources/wnacg.js",
+    "minAppVersion": "1.3.4",
+    "description": "laincat/vensrc MOD 维护版（VeneraX 巡检通过，2026-12-09）；国内直连可能需代理"
+  },
+  {
+    "name": "香香漫画（18+）",
+    "key": "private_rungesc",
+    "version": "1.0.0",
+    "fileName": "rungesc.js",
+    "url": "https://raw.githubusercontent.com/Taototo/venera-comic-sources/09612b3dc074f65b0470d9e9db992e431f317858/sources/private/rungesc.js",
+    "minAppVersion": "1.0.0",
+    "description": "laincat/vensrc 扩展订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "香香腐宅",
+    "key": "boylove",
+    "version": "1.0.0",
+    "fileName": "boylove.js",
+    "url": "https://raw.githubusercontent.com/sy0sy0/V/018fc4c3553fc231b17ae1955c1b2a3686bd5fe4/boylove.js",
+    "minAppVersion": "1.6.0",
+    "description": "laincat/vensrc 主订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "鸟鸟韩漫",
+    "key": "nnhm",
+    "version": "1.3.0",
+    "fileName": "nnhm.js",
+    "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/nnhm.js",
+    "minAppVersion": "1.5.0",
+    "description": "laincat/vensrc 扩展订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "툰코 Toonkor",
+    "key": "toonkor",
+    "version": "1.0.0",
+    "fileName": "toonkor.js",
+    "url": "https://raw.githubusercontent.com/yuyuyu529/venera/9ff8db5cfa2e37ab22b0daa42e7aceb1bfad8049/toonkor.js",
+    "minAppVersion": "1.0.0",
+    "description": "laincat/vensrc 扩展订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "4KHD",
+    "key": "fourkhd",
+    "version": "2.0.7",
+    "fileName": "4khd.js",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/4khd.js",
+    "minAppVersion": "1.6.0",
+    "description": "laincat/vensrc 主订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "4KHD Cosplay",
+    "key": "fourkhd_cosplay",
+    "version": "2.0.0",
+    "fileName": "4khd_cosplay.js",
+    "url": "https://raw.githubusercontent.com/6678670jsy/venera-sources/ec8383dc51c3b13be2dfb9f4576c3edb57629704/4khd_cosplay.js",
+    "minAppVersion": "1.6.0",
+    "description": "laincat/vensrc 主订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "Aitoda · Nao Kanzaki",
+    "key": "photo_deck_aitoda",
+    "version": "0.1.3",
+    "fileName": "aitoda.js",
+    "url": "https://raw.githubusercontent.com/tide23333-max/venera-photo-sources/d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd/scripts/aitoda.js",
+    "minAppVersion": "1.17.0",
+    "description": "laincat/vensrc 扩展订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "Buon Dua",
+    "key": "buondua",
+    "version": "1.2.0",
+    "fileName": "buondua.js",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/buondua.js",
+    "minAppVersion": "1.6.0",
+    "description": "laincat/vensrc 主订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "CosplayTele",
+    "key": "cosplaytele",
+    "version": "1.7.0",
+    "fileName": "cosplaytele.js",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/cosplaytele.js",
+    "minAppVersion": "1.6.0",
+    "description": "laincat/vensrc 主订阅（VeneraX 巡检通过，2026-12-09）；国内直连可能需代理"
+  },
+  {
+    "name": "Cosplay啦",
+    "key": "ciyuandao",
+    "version": "1.0.0",
+    "fileName": "ciyuandao.js",
+    "url": "https://raw.githubusercontent.com/token1008/venera-cn-64bit/a47957c657f39731c3a082e7bab82113d6fc693e/sources-direct/ciyuandao.js",
+    "minAppVersion": "1.0.0",
+    "description": "laincat/vensrc 扩展订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "Cosplay联盟",
+    "key": "pandadiu",
+    "version": "1.2.3",
+    "fileName": "cosplaylm.js",
+    "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/8338b789096bf9132c9f0f6d899dd4f14efe551d/cosplaylm.js",
+    "minAppVersion": "1.0.0",
+    "description": "laincat/vensrc 扩展订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "Geinou Nude",
+    "key": "photo_deck_geinou_nude",
+    "version": "0.1.4",
+    "fileName": "geinou_nude.js",
+    "url": "https://raw.githubusercontent.com/tide23333-max/venera-photo-sources/d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd/scripts/geinou_nude.js",
+    "minAppVersion": "1.17.0",
+    "description": "laincat/vensrc 扩展订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "Gravia",
+    "key": "photo_deck_gravia",
+    "version": "0.1.4",
+    "fileName": "gravia.js",
+    "url": "https://raw.githubusercontent.com/tide23333-max/venera-photo-sources/d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd/scripts/gravia.js",
+    "minAppVersion": "1.17.0",
+    "description": "laincat/vensrc 扩展订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "GravureGalaxy",
+    "key": "gravuregalaxy",
+    "version": "2.0.1",
+    "fileName": "gravuregalaxy.js",
+    "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/8338b789096bf9132c9f0f6d899dd4f14efe551d/gravuregalaxy.js",
+    "minAppVersion": "1.6.0",
+    "description": "laincat/vensrc 扩展订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "GravureLab",
+    "key": "photo_deck_gravurelab",
+    "version": "0.1.3",
+    "fileName": "gravurelab.js",
+    "url": "https://raw.githubusercontent.com/tide23333-max/venera-photo-sources/d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd/scripts/gravurelab.js",
+    "minAppVersion": "1.17.0",
+    "description": "laincat/vensrc 扩展订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "IDOL AREA",
+    "key": "photo_deck_idol_area",
+    "version": "0.1.3",
+    "fileName": "idol_area.js",
+    "url": "https://raw.githubusercontent.com/tide23333-max/venera-photo-sources/d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd/scripts/idol_area.js",
+    "minAppVersion": "1.17.0",
+    "description": "laincat/vensrc 扩展订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "JJCOS",
+    "key": "jjcos",
+    "version": "1.3.0",
+    "fileName": "jjcos.js",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/jjcos.js",
+    "minAppVersion": "1.6.0",
+    "description": "laincat/vensrc 扩展订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "TWOIMG 美女",
+    "key": "twoimg_people",
+    "version": "1.1.1",
+    "fileName": "twoimg.js",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/69b362ac8b1f3540692464b46c716b47f78c3526/real_person_photo_book/twoimg.js",
+    "minAppVersion": "1.6.0",
+    "description": "laincat/vensrc 扩展订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "Xiutaku",
+    "key": "xiutaku",
+    "version": "1.1.0",
+    "fileName": "xiutaku.js",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/xiutaku.js",
+    "minAppVersion": "1.6.0",
+    "description": "laincat/vensrc 扩展订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "图库漫画",
+    "key": "tuku_cc",
+    "version": "1.0.1",
+    "fileName": "tuku_cc.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/tuku_cc.js",
+    "minAppVersion": "1.4.0",
+    "description": "laincat/vensrc 扩展订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "米卡插画",
+    "key": "mikagogo",
+    "version": "1.0.0",
+    "fileName": "mikagogo.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/a59bdea5b75b00f3770c2b831ef830aac05cc67e/mikagogo.js",
+    "minAppVersion": "1.6.3",
+    "description": "laincat/vensrc 扩展订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "美女图库",
+    "key": "pic12345",
+    "version": "1.0.1",
+    "fileName": "pic12345.js",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/2d6385e9d9acea5001835be5ca1ba6e27a509379/real_person_photo_book/pic12345.js",
+    "minAppVersion": "1.6.0",
+    "description": "laincat/vensrc 扩展订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "街拍团",
+    "key": "jiepaituan",
+    "version": "1.0.3",
+    "fileName": "jiepaituan.js",
+    "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/8338b789096bf9132c9f0f6d899dd4f14efe551d/jiepaituan.js",
+    "minAppVersion": "1.6.0",
+    "description": "laincat/vensrc 扩展订阅（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "闺秀网 · Vensrc MOD",
+    "key": "guixiu_pic",
+    "version": "1.2.1",
+    "fileName": "guixiu_pic.js",
+    "url": "https://raw.githubusercontent.com/laincat/vensrc/235e22692fa20b306113b7d285dc329388c0490c/sources/guixiu_pic.js",
+    "minAppVersion": "1.6.0",
+    "description": "laincat/vensrc MOD 维护版（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "魅影画廊 · Vensrc MOD",
+    "key": "private_myhl",
+    "version": "1.0.3",
+    "fileName": "private_myhl.js",
+    "url": "https://raw.githubusercontent.com/laincat/vensrc/17e1bb45ed0ddb561016006610632a1eb60bf04c/sources/private_myhl.js",
+    "minAppVersion": "1.2.0",
+    "description": "laincat/vensrc MOD 维护版（VeneraX 巡检通过，2026-12-09）"
+  },
+  {
+    "name": "Toomics 玩漫（繁中） · Vensrc MOD",
+    "key": "toomics",
+    "version": "1.0.2",
+    "fileName": "toomics.js",
+    "url": "https://raw.githubusercontent.com/laincat/vensrc/ac3d60d6e02970cc40c644012d66ac42b3270c8e/sources/toomics.js",
+    "minAppVersion": "1.6.3",
+    "description": "laincat/vensrc MOD 维护版（VeneraX 巡检通过，2026-12-09）"
+  }
+]
